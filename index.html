@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tenzin Tamdin, mobile and web developer</title>
+  <meta name="description" content="Tenzin Tamdin builds mobile and web apps for Tibetan language and Buddhist texts, including WeBuddhist, Neykor and Monlam AI.">
+  <link rel="canonical" href="https://tentamdin.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tentamdin.github.io/">
+  <meta property="og:title" content="Tenzin Tamdin, mobile and web developer">
+  <meta property="og:description" content="Mobile and web apps for Tibetan language and Buddhist texts.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#work">Skip to work</a>
+  <div class="wrap">
+    <header class="top">
+      <a class="name" href="./">Tenzin Tamdin</a>
+      <nav aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="https://github.com/tentamdin">GitHub</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="intro">
+        <h1>I build mobile and web apps for Tibetan language and Buddhist texts.</h1>
+        <p>Working with WeBuddhist / OpenPecha and Monlam AI. Based in Bangalore and Bylakuppe, India.</p>
+      </section>
+
+      <section class="work" id="work" aria-labelledby="work-title">
+        <h2 class="visually-hidden" id="work-title">Work</h2>
+
+        <article class="app webuddhist">
+          <div class="app-text">
+            <img class="app-icon" src="assets/img/webuddhist-icon.webp" alt="" width="60" height="60">
+            <h3>WeBuddhist</h3>
+            <p class="lead">Read Buddhist texts, follow practice plans and join communities.</p>
+            <p class="stack">Lead contributor. Flutter, Riverpod, Firebase.</p>
+            <div class="buttons">
+              <a class="button solid" href="https://apps.apple.com/us/app/webuddhist/id6745810914" aria-label="App Store: WeBuddhist">App Store</a>
+              <a class="button" href="https://play.google.com/store/apps/details?id=org.pecha.app" aria-label="Google Play: WeBuddhist">Google Play</a>
+            </div>
+          </div>
+          <div class="screens">
+            <img src="assets/img/webuddhist-home.webp" alt="WeBuddhist home screen with today's practice and a daily verse" width="620" height="1349">
+            <img class="lower" src="assets/img/webuddhist-reader.webp" alt="WeBuddhist reader showing a Tibetan text with English translation and commentary" width="620" height="1349">
+          </div>
+        </article>
+
+        <article class="app neykor">
+          <div class="app-text">
+            <img class="app-icon" src="assets/img/neykor-icon.webp" alt="" width="60" height="60" loading="lazy">
+            <h3>Neykor</h3>
+            <p class="lead">A guide to Tibetan monasteries, sacred statues, pilgrimage sites and festivals.</p>
+            <p class="stack">Flutter, Riverpod, SQLite.</p>
+            <div class="buttons">
+              <a class="button solid" href="https://apps.apple.com/us/app/neykor/id6738796267" aria-label="App Store: Neykor">App Store</a>
+              <a class="button" href="https://github.com/MonlamAI/gompa-tour" aria-label="Code: Neykor on GitHub">Code</a>
+            </div>
+          </div>
+          <div class="screens">
+            <img class="lower" src="assets/img/neykor-map.webp" alt="Neykor map with monasteries marked across India and the Himalayas" width="620" height="1342" loading="lazy">
+            <img src="assets/img/neykor-home.webp" alt="Neykor home screen in Tibetan, with statues, monasteries, pilgrimage sites and festivals" width="620" height="1342" loading="lazy">
+          </div>
+        </article>
+
+        <div class="pair">
+          <article class="card monlam">
+            <div class="letters" lang="bo" aria-hidden="true">སྨོན་ལམ།</div>
+            <h3>Monlam AI</h3>
+            <p class="lead">Tibetan machine translation, text-to-speech, speech-to-text and OCR on the web.</p>
+            <p class="stack">Remix, TypeScript, Prisma.</p>
+            <div class="links">
+              <a href="https://monlam.ai">monlam.ai</a>
+              <a href="https://github.com/MonlamAI/monlamai-app-web" aria-label="Code: Monlam AI on GitHub">Code</a>
+            </div>
+          </article>
+
+          <article class="card munsel">
+            <div class="letters" lang="bo" aria-hidden="true">ཀ་ཁ་ག་ང་།</div>
+            <h3>MunSel</h3>
+            <p class="lead">A Tibetan learning app with an AI tutor, writing and speaking drills, and a bilingual news digest.</p>
+            <p class="stack">Hackathon project, mainly frontend. React, TypeScript, FastAPI.</p>
+            <div class="links">
+              <a href="https://github.com/tenlhak/monlam_hackathon26" aria-label="Code: MunSel on GitHub">Code</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="row">
+        <h2>Tools for building Tibetan datasets</h2>
+        <ul class="tools">
+          <li><a href="https://github.com/WeBuddhist/pecha-tools-for-stt"><strong>pecha-tools-for-stt</strong> <span>Transcribe and review audio for Tibetan speech-to-text. Next.js, Prisma.</span></a></li>
+          <li><a href="https://github.com/WeBuddhist/pecha-tool-for-line-image"><strong>pecha-tool-for-line-image</strong> <span>Transcribe line images into text for Tibetan OCR. Next.js, Prisma.</span></a></li>
+          <li><a href="https://github.com/WeBuddhist/Voice-Scribe"><strong>Voice-Scribe</strong> <span>Record audio, submit transcripts and review them. Remix, Prisma.</span></a></li>
+        </ul>
+      </section>
+
+      <section class="row">
+        <h2>What I use</h2>
+        <ul class="skills">
+          <li>Flutter, Dart, Riverpod and Firebase on mobile.</li>
+          <li>TypeScript, React, Next.js, Remix and Tailwind CSS on the web.</li>
+          <li>Prisma, PostgreSQL and GitHub Actions for data and delivery.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="contact" id="contact">
+      <a class="contact-main" href="https://www.linkedin.com/in/tenzintamdin592/">Message me on LinkedIn</a>
+      <div class="links">
+        <a href="https://github.com/tentamdin">GitHub</a>
+        <a href="https://twitter.com/ttamdin5">X</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
